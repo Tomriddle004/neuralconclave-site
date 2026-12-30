@@ -1,2 +1,2 @@
 # neuralconclave-site
-Public website for neuralconclave.com — Gentle Recovery Kitchen Clinic Edition
+Public website for neuralconclave.com — Neural Conclave, Fachverlag & Buchrecherche
